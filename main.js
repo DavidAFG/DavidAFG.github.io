@@ -965,9 +965,8 @@
   (function () {
     const phrases = [
       "the Brazilian Amazon.",
-      "International trade (re)structuring.",
-      "ML and forestry inventories.",
-      "AI supply chains."
+      "RS Data Generation.",
+      "Accessibility and Outcomes.",
     ];
     
     let currentIndex = 0;
